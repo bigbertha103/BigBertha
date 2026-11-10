@@ -1,5 +1,12 @@
 ﻿# CHANGELOG — Big Bertha
 
+## 2026-11-10 — Tri des projets (lot 3) : pause propre
+- [STATUT] Projet En pause ; mission « Validation de bout en bout » passée de « ? » à « En attente (1) » ; reprise : défaut P1 (documents jamais cités) puis test de 30 jours sur LBB. Code, branches (V1 : 1 commit non envoyé) et travail non enregistré non touchés.
+- [DOC] Aucun .md déplacé : docs\ est lu par CLAUDE.md et écrit par les tests (voir bilan du tri).
+
+## 2026-11-10 — Tri des projets (lot 4) : exception validée
+- [STATUT] docs\ conservé en place (lu par CLAUDE.md et les tests) : exception à la règle des 5 .md, validée par Kinder le 2026-11-10.
+
 ## 2026-07-10 — Clôture session 36 — validation grandeur nature + docs BASE
 - [DOC] docs/BASE/langage.md — ajout termes « Préflight » et « Sonde » (section simulation/tests) ; correction 9 → 10 entreprises fake dans « Sample »
 - [DOC] docs/BASE/Tech/architecture.md — Deployment Checklist : correction de la commande finale (`--mode quick` inexistant → `--run-dir ... --day-duration 0`, préflight intégré)

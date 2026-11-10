@@ -2,6 +2,29 @@ PROJET_CONTEXTE — BIG BERTHA
 > Source de vérité absolue. Lire EN ENTIER avant toute action.
 > Toute décision qui contredit ce fichier est interdite.
 ---
+## STATUT — fait foi pour les statuts (lu par Pilotage)
+
+```
+STATUT DU PROJET : En pause
+MISSION : V1 — construction (blocs 1 à 6) — Close
+MISSION : V2 — recherche dans les documents de l'entreprise (blocs 1 à 7) — Close
+MISSION : Validation de bout en bout (phase 4) — En attente (1)
+REPRISE : faire citer les documents de l'entreprise dans les réponses (défaut P1), puis refaire le test de 30 jours sur le serveur LBB
+EXCEPTION : docs\ conservé en place (lu par CLAUDE.md et les tests), exception à la règle des 5 .md validée par Kinder le 2026-11-10
+MISSION : Test grandeur nature 14 jours Neuraltech (2026-07-10) — Close
+IDÉES PARQUÉES :
+  - Les documents indexés ne sont jamais cités dans les réponses (P1, prioritaire)
+  - Score de l'agent d'amélioration figé à 45 pendant 13 jours (P2)
+  - Propositions d'amélioration à cible vide (P3)
+  - 100 % des messages routés vers l'analyste, aucun vers le rédacteur (P4)
+  - Fichiers .doc en erreur, plantage sous Windows sans réglage d'encodage (P5, P6)
+  - Test long de 30 jours à refaire sur le serveur LBB
+  - Rafraîchir le graphe du projet, vérifier la synchro PC et LBB
+  - Feuille de route V2 : réponses en direct, édition des agents, questionnaire d'accueil
+```
+*(Bloc ajouté le 2026-10-30, validé par Kinder.)*
+
+---
 ## 0. RÔLE DE CETTE CONVERSATION
 Tu es le contrôleur permanent du projet Big Bertha. Ton rôle :
 1. **Valider V1** : une fois le code livré, vérifier que chaque composant
