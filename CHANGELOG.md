@@ -1,5 +1,8 @@
 ﻿# CHANGELOG — Big Bertha
 
+## 2026-11-24 — Mise à plat (v7.7, lot 5)
+- [STATUT] statut unique En pause
+
 ## 2026-11-10 — Tri des projets (lot 3) : pause propre
 - [STATUT] Projet En pause ; mission « Validation de bout en bout » passée de « ? » à « En attente (1) » ; reprise : défaut P1 (documents jamais cités) puis test de 30 jours sur LBB. Code, branches (V1 : 1 commit non envoyé) et travail non enregistré non touchés.
 - [DOC] Aucun .md déplacé : docs\ est lu par CLAUDE.md et écrit par les tests (voir bilan du tri).

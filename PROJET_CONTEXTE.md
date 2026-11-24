@@ -2,7 +2,7 @@ PROJET_CONTEXTE — BIG BERTHA
 > Source de vérité absolue. Lire EN ENTIER avant toute action.
 > Toute décision qui contredit ce fichier est interdite.
 ---
-## STATUT — fait foi pour les statuts (lu par Pilotage)
+## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
 
 ```
 STATUT DU PROJET : En pause
