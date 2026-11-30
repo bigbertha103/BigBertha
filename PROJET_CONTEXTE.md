@@ -13,13 +13,13 @@ REPRISE : faire citer les documents de l'entreprise dans les réponses (défaut 
 EXCEPTION : docs\ conservé en place (lu par CLAUDE.md et les tests), exception à la règle des 5 .md validée par Kinder le 2026-11-10
 MISSION : Test grandeur nature 14 jours Neuraltech (2026-07-10) — Close
 IDÉES PARQUÉES :
-  - Les documents indexés ne sont jamais cités dans les réponses (P1, prioritaire)
-  - Score de l'agent d'amélioration figé à 45 pendant 13 jours (P2)
-  - Propositions d'amélioration à cible vide (P3)
-  - 100 % des messages routés vers l'analyste, aucun vers le rédacteur (P4)
-  - Fichiers .doc en erreur, plantage sous Windows sans réglage d'encodage (P5, P6)
-  - Test long de 30 jours à refaire sur le serveur LBB
-  - Rafraîchir le graphe du projet, vérifier la synchro PC et LBB
+  - [Défaut] Les documents indexés ne sont jamais cités dans les réponses (P1, prioritaire)
+  - [Défaut] Score de l'agent d'amélioration figé à 45 pendant 13 jours (P2)
+  - [Défaut] Propositions d'amélioration à cible vide (P3)
+  - [Défaut] 100 % des messages routés vers l'analyste, aucun vers le rédacteur (P4)
+  - [Défaut] Fichiers .doc en erreur, plantage sous Windows sans réglage d'encodage (P5, P6)
+  - [À faire] Test long de 30 jours à refaire sur le serveur LBB
+  - [À faire] Rafraîchir le graphe du projet, vérifier la synchro PC et LBB
   - Feuille de route V2 : réponses en direct, édition des agents, questionnaire d'accueil
 ```
 *(Bloc ajouté le 2026-10-30, validé par Kinder.)*
